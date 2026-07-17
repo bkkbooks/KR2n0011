@@ -25,6 +25,7 @@ markers:
       ', id: KR2n0011_krp_000-bkkkrnewl5}
   - {type: line-break, offset: 72, content: '', id: KR2n0011_WYG_000-1a05}
   - {type: punctuation, offset: 72, content: (, id: KR2n0011_krp_000-bkkpn1}
+  - {type: voice, offset: 72, length: 300, name: note, id: n1}
   - {type: substitution, offset: 81, original: 熈, replacement: 熙, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17668}}
   - {type: punctuation, offset: 93, content: /, id: KR2n0011_krp_000-bkkpn2}
   - {type: substitution, offset: 94, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20757}}
@@ -115,6 +116,7 @@ markers:
   - {type: indent, offset: 434, content: 　　　　　　　　, id: KR2n0011_krp_000-bkkind3}
   - {type: substitution, offset: 435, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20840}}
   - {type: punctuation, offset: 438, content: (, id: KR2n0011_krp_000-bkkpn25}
+  - {type: voice, offset: 438, length: 4, name: note, id: n2}
   - {type: punctuation, offset: 442, content: /, id: KR2n0011_krp_000-bkkpn26}
   - {type: punctuation, offset: 442, content: ), id: KR2n0011_krp_000-bkkpn27}
   - {type: 'kr:newline', offset: 442, content: '
@@ -128,6 +130,7 @@ markers:
   - {type: line-break, offset: 444, content: '', id: KR2n0011_WYG_000-2a04}
   - {type: indent, offset: 444, content: 　　　　, id: KR2n0011_krp_000-bkkind5}
   - {type: punctuation, offset: 444, content: (, id: KR2n0011_krp_000-bkkpn28}
+  - {type: voice, offset: 444, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 445, content: /, id: KR2n0011_krp_000-bkkpn29}
   - {type: punctuation, offset: 445, content: ), id: KR2n0011_krp_000-bkkpn30}
   - {type: 'kr:newline', offset: 454, content: '
@@ -361,12 +364,15 @@ markers:
   - {type: line-break, offset: 1034, content: '', id: KR2n0011_WYG_000-4b04}
   - {type: indent, offset: 1034, content: 　　　　　　　, id: KR2n0011_krp_000-bkkind45}
   - {type: punctuation, offset: 1037, content: (, id: KR2n0011_krp_000-bkkpn31}
+  - {type: voice, offset: 1037, length: 1, name: note, id: n4}
   - {type: punctuation, offset: 1038, content: /, id: KR2n0011_krp_000-bkkpn32}
   - {type: punctuation, offset: 1038, content: ), id: KR2n0011_krp_000-bkkpn33}
   - {type: punctuation, offset: 1040, content: (, id: KR2n0011_krp_000-bkkpn34}
+  - {type: voice, offset: 1040, length: 1, name: note, id: n5}
   - {type: punctuation, offset: 1041, content: /, id: KR2n0011_krp_000-bkkpn35}
   - {type: punctuation, offset: 1041, content: ), id: KR2n0011_krp_000-bkkpn36}
   - {type: punctuation, offset: 1044, content: (, id: KR2n0011_krp_000-bkkpn37}
+  - {type: voice, offset: 1044, length: 1, name: note, id: n6}
   - {type: punctuation, offset: 1045, content: /, id: KR2n0011_krp_000-bkkpn38}
   - {type: punctuation, offset: 1045, content: ), id: KR2n0011_krp_000-bkkpn39}
   - {type: 'kr:newline', offset: 1048, content: '
@@ -377,6 +383,7 @@ markers:
   - {type: indent, offset: 1049, content: 　, id: KR2n0011_krp_000-bkkind47}
   - {type: indent, offset: 1050, content: 　, id: KR2n0011_krp_000-bkkind48}
   - {type: punctuation, offset: 1051, content: (, id: KR2n0011_krp_000-bkkpn40}
+  - {type: voice, offset: 1051, length: 1, name: note, id: n7}
   - {type: punctuation, offset: 1052, content: /, id: KR2n0011_krp_000-bkkpn41}
   - {type: punctuation, offset: 1052, content: ), id: KR2n0011_krp_000-bkkpn42}
   - {type: indent, offset: 1053, content: 　, id: KR2n0011_krp_000-bkkind49}
@@ -385,4 +392,4 @@ markers:
 
       ', id: KR2n0011_krp_000-bkkkrnewl68}
   back: []
-hash: sha256:0be0b1d972ebea3792b8e20b5feae261a553e1c606945f9681f195ae12e02ec7
+hash: sha256:7cff3b53a93ee434465047585a0792894b29ee7aa31dd1a702dc52f18349e04f

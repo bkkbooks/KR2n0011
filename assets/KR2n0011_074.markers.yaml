@@ -23,6 +23,7 @@ markers:
   - {type: line-break, offset: 16, content: '', id: KR2n0011_WYG_074-1a04}
   - {type: indent, offset: 16, content: 　　　, id: KR2n0011_krp_074-bkkind3}
   - {type: punctuation, offset: 17, content: (, id: KR2n0011_krp_074-bkkpn1}
+  - {type: voice, offset: 17, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 18, content: /, id: KR2n0011_krp_074-bkkpn2}
   - {type: punctuation, offset: 18, content: ), id: KR2n0011_krp_074-bkkpn3}
   - {type: 'kr:newline', offset: 18, content: '
@@ -2121,6 +2122,7 @@ markers:
   - {type: line-break, offset: 6321, content: '', id: KR2n0011_WYG_074-23a04}
   - {type: indent, offset: 6321, content: 　　　　, id: KR2n0011_krp_074-bkkind359}
   - {type: punctuation, offset: 6327, content: (, id: KR2n0011_krp_074-bkkpn4}
+  - {type: voice, offset: 6327, length: 133, name: note, id: n2}
   - {type: punctuation, offset: 6338, content: /, id: KR2n0011_krp_074-bkkpn5}
   - {type: punctuation, offset: 6349, content: ), id: KR2n0011_krp_074-bkkpn6}
   - {type: 'kr:newline', offset: 6349, content: '
@@ -2170,6 +2172,7 @@ markers:
   - {type: line-break, offset: 6472, content: '', id: KR2n0011_WYG_074-23b01}
   - {type: indent, offset: 6472, content: 　　　　, id: KR2n0011_krp_074-bkkind364}
   - {type: punctuation, offset: 6476, content: (, id: KR2n0011_krp_074-bkkpn19}
+  - {type: voice, offset: 6476, length: 68, name: note, id: n3}
   - {type: punctuation, offset: 6489, content: /, id: KR2n0011_krp_074-bkkpn20}
   - {type: substitution, offset: 6498, original: 逷, replacement: 逖, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19635}}
   - {type: punctuation, offset: 6502, content: ), id: KR2n0011_krp_074-bkkpn21}
@@ -2405,4 +2408,4 @@ markers:
 
       ', id: KR2n0011_krp_074-bkkkrnewl449}
   back: []
-hash: sha256:6e91cf37eb902f5effcb5b4bbf42d8fcc38fdd14658f1284b45391785846d584
+hash: sha256:40bcab413ae5f333a01f51be2f3304a1ac62f591a2e03920a213a24333f0de19
